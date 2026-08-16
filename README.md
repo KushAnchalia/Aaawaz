@@ -19,7 +19,7 @@
 
 <!-- BADGES -->
 <p align="center">
-  <a href="https://aawazi.vercel.app/">
+  <a href="https://aaawazi.vercel.app//">
     <img src="https://img.shields.io/badge/🌐_Live_Demo-Click_Here-00D9FF?style=for-the-badge&logoColor=white&labelColor=9945FF" alt="Live Demo"/>
   </a>
   <a href="https://github.com/KushAnchalia/Aawaz/issues">
